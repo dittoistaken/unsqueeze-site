@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UnSqueeze</title>
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#0b0b0d;--fg:#ececf1;--muted:#a1a1aa;--accent:#a288ff;--line:#26262b}
+@media (prefers-color-scheme:light){:root{--bg:#fafafa;--fg:#18181b;--muted:#52525b;--accent:#6d4fe0;--line:#e4e4e7}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+header img{width:56px;height:56px;border-radius:13px}
+h1{font-size:28px;margin:0;letter-spacing:-.01em}h2{font-size:18px;margin:32px 0 8px}
+p,li{color:var(--fg)}.muted{color:var(--muted);font-size:14px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+nav{display:flex;gap:16px;font-size:14px;margin-bottom:8px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+ul{padding-left:20px}
+</style>
+</head>
+<body><main>
+<header><img src="icon.png" alt=""><h1>UnSqueeze</h1></header>
+<nav><a href="./">Support</a><a href="privacy.html">Privacy</a><a href="tr/">Türkçe</a></nav>
+<p>UnSqueeze desqueezes photos shot with anamorphic lenses, right on your iPhone. It works with RAW (ARW, DNG and other formats), HEIC and JPEG, edits the photo in Photos without destroying the original, and builds 2–5 frame Instagram stories.</p>
+<h2>Getting help</h2>
+<p>Found a bug or have a question? <a href="https://github.com/dittoistaken/unsqueeze-site/issues">Open an issue on GitHub</a>. Please include your iPhone model, iOS version, camera and lens, and the squeeze ratio you used.</p>
+<h2>Common questions</h2>
+<ul>
+<li><b>How do I undo a desqueeze?</b> In Photos, open the photo, tap Edit, then Revert. The original RAW is never changed.</li>
+<li><b>I had edited the photo in Photos first.</b> UnSqueeze keeps your edit (crop, light …) and desqueezes the edited version.</li>
+<li><b>Which squeeze ratio do I need?</b> The one printed on your lens: 1.33x, 1.5x, 1.6x, 1.8x or 2x. Use Vertiscope if the lens is mounted rotated 90°.</li>
+<li><b>Why is a photo marked with an orange warning?</b> It already contains a desqueeze (a Photos edit was made on top of an UnSqueeze desqueeze), so it is left out to avoid stretching it twice.</li>
+</ul>
+<footer>UnSqueeze · Kayra Yurdakul · Last updated 28 November 2026</footer>
+</main></body></html>
